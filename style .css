@@ -1,0 +1,41 @@
+*{
+    
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    
+}
+
+.clock{
+    background:rgba(255,255,255,0.1);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    color:white;
+    box-shadow:0 0 20px rgba(0,0,0,0.5);
+    backdrop-filter:blur(10px);
+    
+}
+
+.clock h1{
+    margin-bottom:20px;
+    font-size:30px;
+}
+
+#time{
+    font-size:55px;
+    font-weight:bold;
+    letter-spacing:3px;
+}
+
+#date{
+    margin-top:15px;
+    font-size:22px;
+}
